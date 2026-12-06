@@ -30,11 +30,13 @@ Release checklist for `mcp-google-tagmanager`.
 
    ```bash
    mcp-publisher logout
-   mcp-publisher login github --token "$(gh auth token)"
+   mcp-publisher login github
    mcp-publisher publish
    ```
 
-   Use `--token` (device-flow may not see the A1-x-Tech organization). Note that
+   `MCP_GITHUB_TOKEN` must hold a classic PAT (`ghp_…`) with only `read:org` from an Owner
+   of A1-x-Tech: since 2026-12-06 the registry rejects `gh auth token` (`gho_…`), and the
+   device flow does not see the organization. Note that
    `mcp-publisher` publishes the ROOT `server.json` version — if it was not bumped,
    `npm publish` succeeds but `mcp-publisher publish` fails with a misleading
    "400 cannot publish duplicate version".
