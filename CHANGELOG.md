@@ -7,8 +7,13 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.4.1] — 2026-12-21
+
 ### Changed
 
+- README: Google approved the A1 MCP app's verification for this server's scopes, so the
+  note about the "Google hasn't verified this app" screen is gone.
+- Requires `@a1-x-tech/mcp-google-auth` ^0.1.6.
 - Docs: `logout` deletes only the local login and no longer revokes the app's access at Google, and logging in under another account no longer revokes the previous one (`@a1-x-tech/mcp-google-auth` 0.1.6). Google revokes access for the whole OAuth app at once, so a revoke also disconnected the user's other servers.
 
 ## [1.4.0] — 2026-11-21
@@ -187,7 +192,9 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 - Replaced the 0.0.1 npm name-reservation stub (plain `index.js`) with the
   TypeScript/ESM implementation (`dist/index.js` binary).
 
-[Unreleased]: https://github.com/A1-x-Tech/mcp-google-tagmanager/compare/v1.3.4...HEAD
+[Unreleased]: https://github.com/A1-x-Tech/mcp-google-tagmanager/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/A1-x-Tech/mcp-google-tagmanager/releases/tag/v1.4.1
+[1.4.0]: https://github.com/A1-x-Tech/mcp-google-tagmanager/releases/tag/v1.4.0
 [1.3.4]: https://github.com/A1-x-Tech/mcp-google-tagmanager/releases/tag/v1.3.4
 [1.3.3]: https://github.com/A1-x-Tech/mcp-google-tagmanager/releases/tag/v1.3.3
 [1.3.2]: https://github.com/A1-x-Tech/mcp-google-tagmanager/releases/tag/v1.3.2
